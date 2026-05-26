@@ -38,7 +38,7 @@ Auditor (Opus, 独立 session) → FINAL_AUDIT.md
 需要本地已装：[Claude Code CLI](https://docs.claude.com/claude-code)、Python 3、git、bash。GPU 可选。
 
 ```bash
-git clone https://github.com/<your-user>/ai-experiment-workflow.git ~/ai-experiment-workflow
+git clone https://github.com/zhengyang-2002/ai-experiment-workflow.git ~/ai-experiment-workflow
 cd ~/ai-experiment-workflow
 bash install.sh
 ```
