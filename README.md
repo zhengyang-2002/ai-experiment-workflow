@@ -77,6 +77,8 @@ runexp $(date +%Y%m%d)-hello-world
 
 跑通就说明工作流装好了。
 
+> 想深入理解每个阶段在做什么、哪些文件什么时候产生？看 [docs/experiment_lifecycle.md](docs/experiment_lifecycle.md)。
+
 ---
 
 ## 真实使用：写实验 spec
@@ -168,6 +170,8 @@ experiments/20260525_xxx/             ← 一次实验的快照
 │   └── extract_wheels.md       # 给 Claude Code 用的提示词：从实验提炼轮子
 ├── tools/
 │   └── extract_metric.py       # 防止 agent 编造 metric 数字
+├── docs/
+│   └── experiment_lifecycle.md # 实验从启动到结束每个阶段在干什么
 ├── README.md
 ├── LICENSE                     # MIT
 └── VERSION
